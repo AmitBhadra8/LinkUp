@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043790021787",
+    "project_id": "linkup-9c8ec",
+    "storage_bucket": "linkup-9c8ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043790021787:android:c691b9c99b8c5199e6323e",
+        "android_client_info": {
+          "package_name": "com.example.video_communication_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMtiFzd8NyGFT7_m2piGjP9qfJn4Lyvzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
